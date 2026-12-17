@@ -44,7 +44,7 @@ pipeline {
         AWS_CRED_ID        = 'aws-ecr-jenkins'          // Jenkins Credentials ID
         FUNCTION_NAME      = 'ubi-dev-preprocess'     // Terraform: "${project_name}-${environment}-preprocess"
         ECR_REPOSITORY     = 'ubi-dev-preprocess'
-        CI_FUNCTION_NAME   = 'ubi-dev-preprocess-ci'  // Terraform: "${project_name}-${environment}-preprocess-ci"
+        CI_FUNCTION_NAME   = 'ubi-dev-preprocess-smoke'  // Terraform: "${project_name}-${environment}-preprocess-smoke"
         APP_DIR            = 'lambda-python'
 
         // 배포 후 digest를 기록할 IaC 레포 (main에 직접 push)
